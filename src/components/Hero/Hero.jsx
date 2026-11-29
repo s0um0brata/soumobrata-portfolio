@@ -1,6 +1,5 @@
 import { motion } from "motion/react";
 import { useSelector } from "react-redux";
-
 import {
   FaGithub,
   FaLinkedin,
@@ -39,6 +38,7 @@ import { VscVscode } from "react-icons/vsc";
 import { IoSparkles } from "react-icons/io5";
 
 import "./Hero.css";
+import { useState } from "react";
 
 const socialLinks = [
   {
@@ -133,6 +133,7 @@ const technologyGroups = [
 
 const Hero = () => {
   const theme = useSelector((state) => state.theme.mode);
+  const [imageLoaded, setImageLoaded] = useState(false);
   return (
     <section className="hero" id="home">
       <div className="hero-container">
@@ -241,6 +242,13 @@ const Hero = () => {
             <div className="hero-image-glow"></div>
 
             <div className="hero-image-frame">
+              {!imageLoaded && (
+                <div className="profile-image-loader">
+                  <div className="profile-loader-spinner"></div>
+                  <span>Loading profile...</span>
+                </div>
+              )}
+
               <img
                 src={
                   theme === "dark"
@@ -248,7 +256,11 @@ const Hero = () => {
                     : "/images/profile-light.png"
                 }
                 alt="Soumobrata Chanda"
-                className="hero-profile-image"
+                className={`hero-profile-image ${
+                  imageLoaded ? "image-loaded" : "image-loading"
+                }`}
+                onLoad={() => setImageLoaded(true)}
+                onError={() => setImageLoaded(false)}
               />
             </div>
 

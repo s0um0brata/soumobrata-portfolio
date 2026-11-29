@@ -13,33 +13,6 @@ import "./Projects.css";
 
 const projects = [
   {
-    id: 1,
-    title: "RUDD Private Limited",
-    category: "Company Website",
-    description:
-      "A modern and responsive company website designed to showcase software development services, company information and professional digital solutions.",
-    images: ["/images/projects/rudd-website.png"],
-    technologies: ["Next.js", "JavaScript", "Motion", "Syncfusion", "CSS"],
-    liveUrl: "https://rudd-website.netlify.app",
-    githubUrl: "https://github.com/s0um0brata/rudd-website",
-    type: "Personal Project",
-  },
-  {
-    id: 2,
-    title: "AI Interview Generator",
-    category: "AI-Powered Application",
-    description:
-      "An AI-powered interview preparation platform that generates interview questions and helps users prepare for technical interviews using Google's Gemini AI.",
-    images: [
-      "/images/projects/interview-generator-1.png",
-      "/images/projects/interview-generator-2.png",
-    ],
-    technologies: ["React.js", "Node.js", "Google Gemini", "Zod", "Puppeteer"],
-    liveUrl: "https://interview-generator-frontend-smoky.vercel.app/",
-    githubUrl: "https://github.com/s0um0brata/Interview-generator-Frontend",
-    type: "Personal Project",
-  },
-  {
     id: 3,
     title: "KaanchScan",
     category: "Blockchain Explorer",
@@ -78,13 +51,12 @@ const projects = [
     githubUrl: "",
     type: "Professional Project",
   },
-
   {
     id: 5,
     title: "GamersHub – PC Game Store",
     category: "Full Stack Application",
     description:
-      "A full-stack PC game store featuring game listings, detailed game information, user authentication, profile management and cloud-based image uploads. Built with secure JWT access and refresh token authentication, MongoDB integration and Cloudinary.",
+      "A full-stack PC game store, built by me, featuring game listings, detailed game information, user authentication, profile management and cloud-based image uploads. Built with secure JWT access and refresh token authentication, MongoDB integration and Cloudinary.",
     images: ["/images/projects/gamershub.png"],
     technologies: [
       "React.js",
@@ -106,6 +78,38 @@ const projects = [
     githubUrl: "https://github.com/s0um0brata/gamershub-frontend",
     type: "Personal Project",
   },
+  {
+    id: 2,
+    title: "AI Interview Generator",
+    category: "AI-Powered Application",
+    description:
+      "An AI-powered interview preparation platform that generates interview questions and helps users prepare for technical interviews using Google's Gemini AI. A full-stack application built by me.",
+    images: [
+      "/images/projects/interview-generator-1.png",
+      "/images/projects/interview-generator-2.png",
+    ],
+    technologies: ["React.js", "Node.js", "Google Gemini", "Zod", "Puppeteer"],
+    liveUrl: "https://interview-generator-frontend-smoky.vercel.app/",
+    githubUrl: "https://github.com/s0um0brata/Interview-generator-Frontend",
+    type: "Personal Project",
+  },
+  {
+    id: 1,
+    title: "RUDD Private Limited",
+    category: "Company Website",
+    description:
+      "A modern and responsive company website designed to showcase software development services, company information and professional digital solutions.",
+    images: ["/images/projects/rudd-website.png"],
+    technologies: ["Next.js", "JavaScript", "Motion", "Syncfusion", "CSS"],
+    liveUrl: "https://rudd-website.netlify.app",
+    githubUrl: "https://github.com/s0um0brata/rudd-website",
+    type: "Personal Project",
+  },
+];
+
+const projectGroups = [
+  { type: "Professional Project", title: "Professional Projects" },
+  { type: "Personal Project", title: "Personal Projects" },
 ];
 
 function Projects() {
@@ -135,92 +139,104 @@ function Projects() {
 
         {/* PROJECT CARDS */}
 
-        <div className="projects-grid">
-          {projects.map((project, index) => (
-            <motion.article
-              className="project-card"
-              key={project.id}
-              initial={{ opacity: 0, y: 35 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.15 }}
-              transition={{
-                duration: 0.55,
-                delay: (index % 2) * 0.12,
-              }}
-            >
-              {/* PROJECT IMAGE */}
+        {projectGroups.map((group) => (
+          <div className="projects-group" key={group.type}>
+            <h3 className="projects-subheading">{group.title}</h3>
 
-              {/* PROJECT IMAGES */}
+            <div className="projects-grid">
+              {projects
+                .filter((project) => project.type === group.type)
+                .map((project, index) => (
+                  <motion.article
+                    className="project-card"
+                    key={project.id}
+                    initial={{ opacity: 0, y: 35 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true, amount: 0.15 }}
+                    transition={{
+                      duration: 0.55,
+                      delay: (index % 2) * 0.12,
+                    }}
+                  >
+                    {/* PROJECT IMAGE */}
 
-              <div
-                className={`project-image-wrapper ${
-                  project.images.length > 1 ? "multiple-project-images" : ""
-                }`}
-              >
-                {project.images.map((image, imageIndex) => (
-                  <img
-                    key={image}
-                    src={image}
-                    alt={`${project.title} screenshot ${imageIndex + 1}`}
-                    className="project-image"
-                    loading="lazy"
-                  />
+                    {/* PROJECT IMAGES */}
+
+                    <div
+                      className={`project-image-wrapper ${
+                        project.images.length > 1
+                          ? "multiple-project-images"
+                          : ""
+                      }`}
+                    >
+                      {project.images.map((image, imageIndex) => (
+                        <img
+                          key={image}
+                          src={image}
+                          alt={`${project.title} screenshot ${imageIndex + 1}`}
+                          className="project-image"
+                          loading="lazy"
+                        />
+                      ))}
+
+                      <span className="project-type">{project.type}</span>
+                    </div>
+
+                    {/* PROJECT CONTENT */}
+
+                    <div className="project-content">
+                      <span className="project-category">
+                        <FaLaptopCode />
+                        {project.category}
+                      </span>
+
+                      <h3>{project.title}</h3>
+
+                      <p className="project-description">
+                        {project.description}
+                      </p>
+
+                      {/* TECHNOLOGIES */}
+
+                      <div className="project-technologies">
+                        {project.technologies.map((tech) => (
+                          <span key={tech}>{tech}</span>
+                        ))}
+                      </div>
+
+                      {/* PROJECT LINKS */}
+
+                      <div className="project-links">
+                        {project.liveUrl && (
+                          <a
+                            href={project.liveUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="project-live-link"
+                          >
+                            Live Preview
+                            <FaExternalLinkAlt />
+                          </a>
+                        )}
+
+                        {project.githubUrl && (
+                          <a
+                            href={project.githubUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="project-github-link"
+                          >
+                            <FaGithub />
+                            Source Code
+                          </a>
+                        )}
+                      </div>
+                    </div>
+                  </motion.article>
                 ))}
-
-                <span className="project-type">{project.type}</span>
-              </div>
-
-              {/* PROJECT CONTENT */}
-
-              <div className="project-content">
-                <span className="project-category">
-                  <FaLaptopCode />
-                  {project.category}
-                </span>
-
-                <h3>{project.title}</h3>
-
-                <p className="project-description">{project.description}</p>
-
-                {/* TECHNOLOGIES */}
-
-                <div className="project-technologies">
-                  {project.technologies.map((tech) => (
-                    <span key={tech}>{tech}</span>
-                  ))}
-                </div>
-
-                {/* PROJECT LINKS */}
-
-                <div className="project-links">
-                  {project.liveUrl && (
-                    <a
-                      href={project.liveUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="project-live-link"
-                    >
-                      Live Preview
-                      <FaExternalLinkAlt />
-                    </a>
-                  )}
-
-                  {project.githubUrl && (
-                    <a
-                      href={project.githubUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="project-github-link"
-                    >
-                      <FaGithub />
-                      Source Code
-                    </a>
-                  )}
-                </div>
-              </div>
-            </motion.article>
-          ))}
-        </div>
+            </div>
+          </div>
+        ))}
 
         {/* BOTTOM CTA */}
 
