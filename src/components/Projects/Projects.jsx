@@ -11,8 +11,6 @@ import { FaArrowUpRightFromSquare } from "react-icons/fa6";
 
 import "./Projects.css";
 
-
-
 const projects = [
   {
     id: 1,
@@ -24,7 +22,7 @@ const projects = [
     technologies: ["Next.js", "JavaScript", "Motion", "Syncfusion", "CSS"],
     liveUrl: "https://rudd-website.netlify.app",
     githubUrlFront: "https://github.com/s0um0brata/rudd-website",
-    githubUrlBack:"",
+    githubUrlBack: "",
     type: "Personal Project",
   },
   {
@@ -37,16 +35,11 @@ const projects = [
       "/images/projects/interview-generator-1.png",
       "/images/projects/interview-generator-2.png",
     ],
-    technologies: [
-      "React.js",
-      "Node.js",
-      "Google Gemini",
-      "Zod",
-      "Puppeteer",
-    ],
+    technologies: ["React.js", "Node.js", "Google Gemini", "Zod", "Puppeteer"],
     liveUrl: "https://interview-generator-frontend-smoky.vercel.app/",
-    githubUrlFront: "https://github.com/s0um0brata/Interview-generator-Frontend",
-    githubUrlBack:"https://github.com/s0um0brata/Interview-generator-Backend",
+    githubUrlFront:
+      "https://github.com/s0um0brata/Interview-generator-Frontend",
+    githubUrlBack: "https://github.com/s0um0brata/Interview-generator-Backend",
     type: "Personal Project",
   },
   {
@@ -66,7 +59,7 @@ const projects = [
     ],
     liveUrl: "https://www.kaanchscan.com",
     githubUrlFront: "",
-    githubUrlBack:"",
+    githubUrlBack: "",
     type: "Professional Project",
   },
   {
@@ -87,7 +80,7 @@ const projects = [
     ],
     liveUrl: "https://app.kaanch.com",
     githubUrlFront: "",
-    githubUrlBack:"",
+    githubUrlBack: "",
     type: "Professional Project",
   },
   {
@@ -115,7 +108,7 @@ const projects = [
     ],
     liveUrl: "https://gamershub-frontend-sandy.vercel.app",
     githubUrlFront: "https://github.com/s0um0brata/gamershub-frontend",
-    githubUrlBack:"https://github.com/s0um0brata/gamershub-backend",
+    githubUrlBack: "https://github.com/s0um0brata/gamershub-backend",
     type: "Personal Project",
   },
   {
@@ -123,7 +116,7 @@ const projects = [
     title: "USDC Analytics Platform",
     category: "Blockchain Analytics & Backend",
     description:
-      "A blockchain analytics backend built with Python and FastAPI to retrieve and analyze USDC token information, latest Ethereum blocks and token transfer records. Integrated Web3.py with Ethereum Mainnet and MongoDB Atlas using asynchronous database operations for efficient data storage and retrieval.",
+      "A blockchain analytics platform built with Python and FastAPI to retrieve and analyze USDC token information, latest Ethereum blocks, and token transfer records. Integrated Web3.py with Ethereum Mainnet and MongoDB Atlas using asynchronous database operations for efficient data storage and retrieval. Also integrated the Groq API to build an AI-powered assistant for the USDC platform, enabling users to interact with blockchain data through natural-language queries.",
     images: ["/images/projects/usdc-analytics.png"],
     technologies: [
       "Python",
@@ -135,15 +128,15 @@ const projects = [
       "AsyncMongoClient",
       "REST APIs",
       "JSON",
+      "Groq API",
+      "AI Assistant",
     ],
     liveUrl: "https://usdc-frontend-alpha.vercel.app",
     githubUrlFront: "https://github.com/s0um0brata/usdc-frontend",
-    githubUrlBack:"https://github.com/s0um0brata/usdc-backend",
+    githubUrlBack: "https://github.com/s0um0brata/usdc-backend",
     type: "Personal Project",
   },
 ];
-
-
 
 const projectGroups = [
   { type: "Professional Project", title: "Professional Projects" },
@@ -196,7 +189,6 @@ function Projects() {
                       delay: (index % 2) * 0.12,
                     }}
                   >
-
                     {/* PROJECT IMAGES */}
 
                     <div
