@@ -11,7 +11,44 @@ import { FaArrowUpRightFromSquare } from "react-icons/fa6";
 
 import "./Projects.css";
 
+
+
 const projects = [
+  {
+    id: 1,
+    title: "RUDD Private Limited",
+    category: "Company Website",
+    description:
+      "A modern and responsive company website designed to showcase software development services, company information and professional digital solutions.",
+    images: ["/images/projects/rudd-website.png"],
+    technologies: ["Next.js", "JavaScript", "Motion", "Syncfusion", "CSS"],
+    liveUrl: "https://rudd-website.netlify.app",
+    githubUrlFront: "https://github.com/s0um0brata/rudd-website",
+    githubUrlBack:"",
+    type: "Personal Project",
+  },
+  {
+    id: 2,
+    title: "AI Interview Generator",
+    category: "AI-Powered Application",
+    description:
+      "An AI-powered interview preparation platform that generates interview questions and helps users prepare for technical interviews using Google's Gemini AI. A full-stack application built by me.",
+    images: [
+      "/images/projects/interview-generator-1.png",
+      "/images/projects/interview-generator-2.png",
+    ],
+    technologies: [
+      "React.js",
+      "Node.js",
+      "Google Gemini",
+      "Zod",
+      "Puppeteer",
+    ],
+    liveUrl: "https://interview-generator-frontend-smoky.vercel.app/",
+    githubUrlFront: "https://github.com/s0um0brata/Interview-generator-Frontend",
+    githubUrlBack:"https://github.com/s0um0brata/Interview-generator-Backend",
+    type: "Personal Project",
+  },
   {
     id: 3,
     title: "KaanchScan",
@@ -28,7 +65,8 @@ const projects = [
       "WebSocket",
     ],
     liveUrl: "https://www.kaanchscan.com",
-    githubUrl: "",
+    githubUrlFront: "",
+    githubUrlBack:"",
     type: "Professional Project",
   },
   {
@@ -48,7 +86,8 @@ const projects = [
       "CSS",
     ],
     liveUrl: "https://app.kaanch.com",
-    githubUrl: "",
+    githubUrlFront: "",
+    githubUrlBack:"",
     type: "Professional Project",
   },
   {
@@ -75,37 +114,36 @@ const projects = [
       "Google Gemini",
     ],
     liveUrl: "https://gamershub-frontend-sandy.vercel.app",
-    githubUrl: "https://github.com/s0um0brata/gamershub-frontend",
+    githubUrlFront: "https://github.com/s0um0brata/gamershub-frontend",
+    githubUrlBack:"https://github.com/s0um0brata/gamershub-backend",
     type: "Personal Project",
   },
   {
-    id: 2,
-    title: "AI Interview Generator",
-    category: "AI-Powered Application",
+    id: 6,
+    title: "USDC Analytics Platform",
+    category: "Blockchain Analytics & Backend",
     description:
-      "An AI-powered interview preparation platform that generates interview questions and helps users prepare for technical interviews using Google's Gemini AI. A full-stack application built by me.",
-    images: [
-      "/images/projects/interview-generator-1.png",
-      "/images/projects/interview-generator-2.png",
+      "A blockchain analytics backend built with Python and FastAPI to retrieve and analyze USDC token information, latest Ethereum blocks and token transfer records. Integrated Web3.py with Ethereum Mainnet and MongoDB Atlas using asynchronous database operations for efficient data storage and retrieval.",
+    images: ["/images/projects/usdc-analytics.png"],
+    technologies: [
+      "Python",
+      "FastAPI",
+      "Web3.py",
+      "Ethereum",
+      "USDC",
+      "MongoDB Atlas",
+      "AsyncMongoClient",
+      "REST APIs",
+      "JSON",
     ],
-    technologies: ["React.js", "Node.js", "Google Gemini", "Zod", "Puppeteer"],
-    liveUrl: "https://interview-generator-frontend-smoky.vercel.app/",
-    githubUrl: "https://github.com/s0um0brata/Interview-generator-Frontend",
-    type: "Personal Project",
-  },
-  {
-    id: 1,
-    title: "RUDD Private Limited",
-    category: "Company Website",
-    description:
-      "A modern and responsive company website designed to showcase software development services, company information and professional digital solutions.",
-    images: ["/images/projects/rudd-website.png"],
-    technologies: ["Next.js", "JavaScript", "Motion", "Syncfusion", "CSS"],
-    liveUrl: "https://rudd-website.netlify.app",
-    githubUrl: "https://github.com/s0um0brata/rudd-website",
+    liveUrl: "https://usdc-frontend-alpha.vercel.app",
+    githubUrlFront: "https://github.com/s0um0brata/usdc-frontend",
+    githubUrlBack:"https://github.com/s0um0brata/usdc-backend",
     type: "Personal Project",
   },
 ];
+
+
 
 const projectGroups = [
   { type: "Professional Project", title: "Professional Projects" },
@@ -158,7 +196,6 @@ function Projects() {
                       delay: (index % 2) * 0.12,
                     }}
                   >
-                    {/* PROJECT IMAGE */}
 
                     {/* PROJECT IMAGES */}
 
@@ -219,15 +256,26 @@ function Projects() {
                           </a>
                         )}
 
-                        {project.githubUrl && (
+                        {project.githubUrlFront && (
                           <a
-                            href={project.githubUrl}
+                            href={project.githubUrlFront}
                             target="_blank"
                             rel="noopener noreferrer"
                             className="project-github-link"
                           >
                             <FaGithub />
-                            Source Code
+                            Frontend Source Code
+                          </a>
+                        )}
+                        {project.githubUrlBack && (
+                          <a
+                            href={project.githubUrlBack}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="project-github-link"
+                          >
+                            <FaGithub />
+                            Backend Source Code
                           </a>
                         )}
                       </div>
