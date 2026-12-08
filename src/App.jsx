@@ -11,6 +11,7 @@ import Education from "./components/Education/Education";
 import Contact from "./components/Contact/Contact";
 import Footer from "./components/Footer/Footer";
 import TechNetworkBackground from "./components/TechNetworkBackground/TechNetworkBackground";
+import { Analytics } from "@vercel/analytics/react";
 
 import "./App.css";
 
@@ -39,6 +40,7 @@ function App() {
           <Footer />
         </main>
       </div>
+       <Analytics />
     </div>
   );
 }
