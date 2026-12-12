@@ -174,7 +174,7 @@ const Hero = () => {
             </a>
 
             <a
-              href="/files/soumobrata_updatedCV.pdf"
+              href="/files/soumobrata_updatedCV2.pdf"
               download
               className="hero-btn hero-btn-secondary"
             >
@@ -182,7 +182,7 @@ const Hero = () => {
               Download CV
             </a>
             <a
-              href="/files/Soumobrata_Chanda_Cover_Letter.pdf"
+              href="/files/Soumobrata_Chanda_Cover_Letter(1).pdf"
               download
               className="hero-btn hero-btn-secondary"
             >
