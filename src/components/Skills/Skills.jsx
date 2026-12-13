@@ -25,7 +25,6 @@ import {
   SiEthereum,
   SiAxios,
   SiVite,
-  SiFigma,
 } from "react-icons/si";
 
 import { FaCode, FaDatabase, FaWandMagicSparkles } from "react-icons/fa6";
@@ -92,7 +91,6 @@ const skillCategories = [
       { name: "VS Code", icon: <FaCode /> },
       { name: "Syncfusion", icon: <FaCode /> },
       { name: "Material UI", icon: <FaCode /> },
-      { name: "Figma", icon: <SiFigma /> },
     ],
   },
   {
