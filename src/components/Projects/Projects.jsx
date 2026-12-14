@@ -136,6 +136,33 @@ const projects = [
     githubUrlBack: "https://github.com/s0um0brata/usdc-backend",
     type: "Personal Project",
   },
+
+  {
+    id: 7,
+    title: "CareerPilot AI – AI Career Management Platform",
+    category: "AI-Powered Full Stack Application",
+    description:
+      "An AI-powered career management platform designed to help users improve their job applications and career prospects. Features include resume PDF upload and extraction, AI-powered resume analysis, job description matching with compatibility scores, personalized skill-gap analysis, cover letter generation and an AI career assistant. Built with Next.js, Node.js, Express.js and MongoDB, with Groq API integration powering its AI capabilities.",
+    images: ["/images/projects/career-ai.png"],
+    technologies: [
+      "Next.js",
+      "React.js",
+      "JavaScript",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "REST APIs",
+      "Groq API",
+      "AI Assistant",
+      "PDF Processing",
+    ],
+    liveUrl: "https://career-ai-frontend-orcin.vercel.app",
+    githubUrlFront: "https://github.com/s0um0brata/career-ai-frontend",
+    githubUrlBack: "https://github.com/s0um0brata/career-ai-backend",
+    type: "Personal Project",
+  },
+
 ];
 
 const projectGroups = [
