@@ -139,7 +139,7 @@ const projects = [
 
   {
     id: 7,
-    title: "CareerPilot AI – AI Career Management Platform",
+    title: "Career AI – AI Career Management Platform",
     category: "AI-Powered Full Stack Application",
     description:
       "An AI-powered career management platform designed to help users improve their job applications and career prospects. Features include resume PDF upload and extraction, AI-powered resume analysis, job description matching with compatibility scores, personalized skill-gap analysis, cover letter generation and an AI career assistant. Built with Next.js, Node.js, Express.js and MongoDB, with Groq API integration powering its AI capabilities.",
