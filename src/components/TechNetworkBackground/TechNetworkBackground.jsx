@@ -23,6 +23,7 @@ const networkNodes = [
   { id: "ethers", name: "Ethers.js", x: 370, y: 570 },
   { id: "wallet", name: "WalletConnect", x: 650, y: 650 },
   { id: "tailwind", name: "Tailwind CSS", x: 900, y: 590 },
+  { id: "google-oauth", name: "Google OAuth", x: 1050, y: 590 },
   { id: "chatgpt", name: "ChatGPT", x: 1160, y: 650 },
 
   { id: "github", name: "GitHub", x: 260, y: 850 },
@@ -65,6 +66,8 @@ const networkConnections = [
   ["postman", "motion"],
   ["motion", "api"],
   ["node", "api"],
+  ["google-oauth", "node"],
+  ["google-oauth", "express"],
 ];
 
 // Space between the node centre and the label: 12px max glow + 3px gap
