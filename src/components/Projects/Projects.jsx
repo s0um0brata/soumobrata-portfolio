@@ -88,7 +88,7 @@ const projects = [
     title: "GamersHub – PC Game Store",
     category: "Full Stack Application",
     description:
-      "A full-stack PC game store, built by me, featuring game listings, detailed game information, user authentication, profile management and cloud-based image uploads. Built with secure JWT access and refresh token authentication, MongoDB integration and Cloudinary.",
+      "A full-stack PC game store featuring comprehensive game listings, detailed game information, secure user authentication, profile management and cloud-based image uploads. Implemented JWT-based access and refresh token authentication, Google OAuth integration for seamless Google Sign-In, and RESTful APIs with MongoDB and Cloudinary for data management and media storage.",
     images: ["/images/projects/gamershub.png"],
     technologies: [
       "React.js",
@@ -162,7 +162,6 @@ const projects = [
     githubUrlBack: "https://github.com/s0um0brata/career-ai-backend",
     type: "Personal Project",
   },
-
 ];
 
 const projectGroups = [

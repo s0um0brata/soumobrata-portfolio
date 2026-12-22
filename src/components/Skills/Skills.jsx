@@ -10,6 +10,7 @@ import {
   FaGitAlt,
   FaGithub,
   FaBootstrap,
+  FaGoogle,
 } from "react-icons/fa";
 
 import {
@@ -66,6 +67,7 @@ const skillCategories = [
       { name: "Express.js", icon: <SiExpress /> },
       { name: "MongoDB", icon: <SiMongodb /> },
       { name: "Axios", icon: <SiAxios /> },
+      { name: "Google OAuth", icon: <FaGoogle /> },
     ],
   },
   {
