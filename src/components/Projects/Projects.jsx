@@ -105,6 +105,7 @@ const projects = [
       "JWT",
       "ChatGPT",
       "Google Gemini",
+      "Google OAuth",
     ],
     liveUrl: "https://gamershub-frontend-sandy.vercel.app",
     githubUrlFront: "https://github.com/s0um0brata/gamershub-frontend",
